@@ -1,0 +1,63 @@
+{
+  "atol": 1e-08,
+  "rtol": 1e-06,
+  "tables": [
+    {
+      "table": "T1_descriptive",
+      "status": "PASS",
+      "rows": 12,
+      "cells": 84,
+      "mismatches": []
+    },
+    {
+      "table": "T2_baseline",
+      "status": "PASS",
+      "rows": 5,
+      "cells": 50,
+      "mismatches": []
+    },
+    {
+      "table": "T3_outcomes",
+      "status": "PASS",
+      "rows": 7,
+      "cells": 35,
+      "mismatches": []
+    },
+    {
+      "table": "T4_intensity",
+      "status": "PASS",
+      "rows": 9,
+      "cells": 54,
+      "mismatches": []
+    },
+    {
+      "table": "T5_heterogeneity",
+      "status": "PASS",
+      "rows": 8,
+      "cells": 40,
+      "mismatches": []
+    },
+    {
+      "table": "T6_iv",
+      "status": "PASS",
+      "rows": 1,
+      "cells": 9,
+      "mismatches": []
+    },
+    {
+      "table": "T7_robustness",
+      "status": "PASS",
+      "rows": 5,
+      "cells": 25,
+      "mismatches": []
+    }
+  ],
+  "placebo": {
+    "n_a": 500,
+    "n_b": 500,
+    "max_abs_diff": 5.2258544713801314e-17,
+    "mean_a": -6.694531399630726e-05,
+    "mean_b": -6.694531399630724e-05
+  },
+  "all_pass": true
+}

@@ -1,0 +1,15 @@
+2026-12-28 00:27:35,898 | B | INFO | === HARNESS B START ===
+2026-12-28 00:27:35,902 | B | INFO | B: scanning 656 NASA daily files
+2026-12-28 00:28:13,979 | B | INFO | B: grid-year built: 16400 records, 656 grids
+2026-12-28 00:28:14,567 | B | INFO | B: indexed income=69865 balance=69867 cashflow=69860 geo=24915
+2026-12-28 00:28:15,289 | B | INFO | B: initial matched records=63809
+2026-12-28 00:28:16,253 | B | INFO | B: final panel=63688 rows, 5148 firms, 279 cities
+2026-12-28 00:28:16,559 | B | INFO | B: sparse design rank FY=5162 FPY=5582
+2026-12-28 00:28:16,707 | B | INFO | B: saved T1_descriptive (12 rows)
+2026-12-28 00:28:17,180 | B | INFO | B: saved T2_baseline (5 rows)
+2026-12-28 00:28:17,871 | B | INFO | B: saved T3_outcomes (7 rows)
+2026-12-28 00:28:18,588 | B | INFO | B: saved T4_intensity (9 rows)
+2026-12-28 00:28:19,539 | B | INFO | B: saved T5_heterogeneity (8 rows)
+2026-12-28 00:28:19,721 | B | INFO | B: saved T6_iv (1 rows)
+2026-12-28 00:29:38,256 | B | INFO | B: saved T7_robustness (5 rows)
+2026-12-28 00:29:38,264 | B | INFO | === HARNESS B DONE in 122.4s ===

@@ -1,0 +1,20 @@
+2026-12-28 00:09:52,836 | INFO | === RAW DATA ACQUISITION START (stage=nasa) ===
+2026-12-28 00:09:52,870 | INFO | Fetching NASA POWER daily data for 860 grid points (2000-2024), workers=2 ...
+2026-12-28 00:09:52,879 | INFO | NASA progress 50/860 | {'ok': 0, 'cached': 50, 'no_data': 0, 'error': 0}
+2026-12-28 00:09:52,879 | INFO | NASA progress 100/860 | {'ok': 0, 'cached': 100, 'no_data': 0, 'error': 0}
+2026-12-28 00:09:52,880 | INFO | NASA progress 150/860 | {'ok': 0, 'cached': 150, 'no_data': 0, 'error': 0}
+2026-12-28 00:09:52,881 | INFO | NASA progress 200/860 | {'ok': 0, 'cached': 200, 'no_data': 0, 'error': 0}
+2026-12-28 00:09:52,883 | INFO | NASA progress 250/860 | {'ok': 0, 'cached': 250, 'no_data': 0, 'error': 0}
+2026-12-28 00:09:52,886 | INFO | NASA progress 300/860 | {'ok': 0, 'cached': 300, 'no_data': 0, 'error': 0}
+2026-12-28 00:09:52,889 | INFO | NASA progress 350/860 | {'ok': 0, 'cached': 350, 'no_data': 0, 'error': 0}
+2026-12-28 00:09:52,891 | INFO | NASA progress 400/860 | {'ok': 0, 'cached': 400, 'no_data': 0, 'error': 0}
+2026-12-28 00:09:52,896 | INFO | NASA progress 450/860 | {'ok': 0, 'cached': 450, 'no_data': 0, 'error': 0}
+2026-12-28 00:09:52,896 | INFO | NASA progress 500/860 | {'ok': 0, 'cached': 500, 'no_data': 0, 'error': 0}
+2026-12-28 00:09:52,900 | INFO | NASA progress 550/860 | {'ok': 0, 'cached': 550, 'no_data': 0, 'error': 0}
+2026-12-28 00:09:52,905 | INFO | NASA progress 600/860 | {'ok': 0, 'cached': 600, 'no_data': 0, 'error': 0}
+2026-12-28 00:09:53,189 | WARNING | HTTP 429 retry 1/4 for https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX,T2M,RH2M,PRECTOTCORR&communi: HTTP Error 429: Too Many Requests (sleep 12s)
+2026-12-28 00:09:53,340 | WARNING | HTTP 429 retry 1/4 for https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX,T2M,RH2M,PRECTOTCORR&communi: HTTP Error 429: Too Many Requests (sleep 12s)
+2026-12-28 00:10:05,515 | WARNING | HTTP 429 retry 2/4 for https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX,T2M,RH2M,PRECTOTCORR&communi: HTTP Error 429: Too Many Requests (sleep 24s)
+2026-12-28 00:10:05,815 | WARNING | HTTP 429 retry 2/4 for https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX,T2M,RH2M,PRECTOTCORR&communi: HTTP Error 429: Too Many Requests (sleep 24s)
+2026-12-28 00:10:29,930 | WARNING | HTTP 429 retry 3/4 for https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX,T2M,RH2M,PRECTOTCORR&communi: HTTP Error 429: Too Many Requests (sleep 36s)
+2026-12-28 00:10:30,291 | WARNING | HTTP 429 retry 3/4 for https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX,T2M,RH2M,PRECTOTCORR&communi: HTTP Error 429: Too Many Requests (sleep 36s)

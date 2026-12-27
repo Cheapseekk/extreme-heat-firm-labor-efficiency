@@ -1,0 +1,18 @@
+# 原始数据逐日气象文件（314MB，可从公开 API 重下；内部交付包含完整副本）
+data/raw/nasa_daily/
+data/raw/ok_geo.csv.7z
+
+# 内部交付专用（完整会话记录含系统上下文，不上传公开仓库）
+docs/conversation_record.txt
+docs/conversation_record.jsonl
+
+# 编译中间文件
+*.aux
+*.log.bak
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+__pycache__/
+.DS_Store

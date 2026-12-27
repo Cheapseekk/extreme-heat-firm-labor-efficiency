@@ -1,0 +1,62 @@
+[
+  {
+    "spec": "(1) FE+年FE,无控制",
+    "x": "heat_anom10",
+    "beta": -0.003990285196610341,
+    "se": 0.0016589865865563496,
+    "t": -2.405254646990967,
+    "N": 63688,
+    "clusters": 279,
+    "fe": "firm_id+year_fe",
+    "cluster": "city",
+    "controls": false
+  },
+  {
+    "spec": "(2) FE+年FE,含控制",
+    "x": "heat_anom10",
+    "beta": -0.0033144075677514844,
+    "se": 0.001962763994888342,
+    "t": -1.6886429424949967,
+    "N": 63688,
+    "clusters": 279,
+    "fe": "firm_id+year_fe",
+    "cluster": "city",
+    "controls": true
+  },
+  {
+    "spec": "(3) FE+省×年FE,主规格",
+    "x": "heat_anom10",
+    "beta": -0.005990566834019459,
+    "se": 0.0032066731713173507,
+    "t": -1.8681563458362804,
+    "N": 63688,
+    "clusters": 279,
+    "fe": "firm_id+prov_year",
+    "cluster": "city",
+    "controls": true
+  },
+  {
+    "spec": "(4) 高温日水平值",
+    "x": "heat35_10",
+    "beta": -0.005981658768710253,
+    "se": 0.0031365960257180928,
+    "t": -1.907054245961053,
+    "N": 63688,
+    "clusters": 279,
+    "fe": "firm_id+prov_year",
+    "cluster": "city",
+    "controls": true
+  },
+  {
+    "spec": "(5) 主规格,省×年聚类",
+    "x": "heat_anom10",
+    "beta": -0.005990566834019459,
+    "se": 0.00340217971640996,
+    "t": -1.7608025834510619,
+    "N": 63688,
+    "clusters": 465,
+    "fe": "firm_id+prov_year",
+    "cluster": "prov_year",
+    "controls": true
+  }
+]
